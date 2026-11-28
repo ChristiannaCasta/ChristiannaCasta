@@ -40,4 +40,4 @@ I am proficient across the major AI platforms and I use them daily to build work
 
 ## Contact
 
-christiannacasta@gmail.com · Clearwater, Florida
+christiannacasta@gmail.com · Tampa Bay Area, Florida
