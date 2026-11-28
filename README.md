@@ -1,16 +1,43 @@
-## Hi there 👋
+# Christianna Casta
 
-<!--
-**ChristiannaC69/ChristiannaC69** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Systems Builder · Client Experience Executive · Founder, Christianna Casta, Inc.**
 
-Here are some ideas to get you started:
+I design and direct AI systems that run real business operations, and I lead the client experience for a luxury real estate developer. My work gives owners back their time, their control, and their freedom while their business expands.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About
+
+- Executive, Client Experience (Division 6) at Valor Capital Real Estate Development, reporting to the CEO. I built the division and its full client experience framework: onboarding, happiness tracking, issue resolution, and satisfaction metrics.
+- Founder and President of Christianna Casta, Inc., where I build AI business systems for my own company and for clients: AI executive teams, onboarding systems, sales funnels, and members areas.
+- Background in architecture and interior design (FIT, New York; USP, Sao Paulo), 30+ years across design, real estate, and client leadership.
+- Languages: English, Spanish, Portuguese.
+
+## AI Systems I Work With
+
+I am proficient across the major AI platforms and I use them daily to build working systems, not demos:
+
+- **Claude** — AI executive team design, prompt systems, operations
+- **ChatGPT** — research, content systems, workflow support
+- **Grok** — research and analysis
+- **Muse** — AI-assisted building and publishing
+- **Base44** — business apps, funnels, and members areas
+- **GitHub** — project hosting and version control
+
+## What I Build
+
+- AI executive office systems: a full AI team with divisions, desks, and daily reporting
+- Meeting and operations apps: meeting preparation apps with a section for each staff member, checklists, goals, and the documents everyone must review or bring, replacing memo chains entirely
+- Internal communication, event planning, and travel planning apps with live links, for tasks small or large, temporary or long term
+- Client onboarding systems that take a buyer from purchase to fully set up
+- Client experience and happiness tracking systems with resolution metrics
+- Websites, sales funnels, landing pages, and members areas with gated content
+- AI training materials and prompt libraries
+- CRM and internal systems: Go High Level, HubSpot, ClickUp, Asana.
+
+## Selected Work
+
+- Prompts Vault, my AI systems product and live funnel: https://promptsvault.co
+- Everything in one place: https://linktr.ee/christiannacasta
+
+## Contact
+
+christiannacasta@gmail.com · Clearwater, Florida
