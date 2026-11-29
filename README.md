@@ -31,12 +31,27 @@ I am proficient across the major AI platforms and I use them daily to build work
 - Client experience and happiness tracking systems with resolution metrics
 - Websites, sales funnels, landing pages, and members areas with gated content
 - AI training materials and prompt libraries
-- CRM and internal systems: Go High Level, HubSpot, ClickUp, Asana.
+- CRM and internal systems: Go High Level, HubSpot, ClickUp, Asana
 
 ## Selected Work
 
-- Prompts Vault, my AI systems product and live funnel: https://promptsvault.co
-- Everything in one place: https://linktr.ee/christiannacasta
+**Prompts Vault · The Casta Method** — my AI systems product, live at https://promptsvault.co
+
+- [Prompts Vault Funnel](https://github.com/ChristiannaCasta/prompts-vault-funnel) — the main sales funnel, live, update in progress
+- [Prompts Vault Split One Funnel](https://github.com/ChristiannaCasta/prompts-vault-split-one-funnel) — companion funnel, under design review
+- [Prompts Vault Split Two Funnel](https://github.com/ChristiannaCasta/prompts-vault-split-two-funnel) — companion funnel, under design review
+- [Prompts Vault Members Area](https://github.com/ChristiannaCasta/prompts-vault-members-area) — the members home: public showcase with the prompt libraries locked, and a code protected sample peek inside
+
+**Timeless · The Casta Effect** — the wellness line
+
+- [Timeless Funnels](https://github.com/ChristiannaCasta/timeless-funnels) — the Timeless funnel set, under design review
+- [Timeless App](https://github.com/ChristiannaCasta/timeless-app) — the Timeless members app, in process; its product areas are members only
+
+**The Divine Table** — my cookbook series, published on Amazon KDP
+
+- [The Divine Table](https://github.com/ChristiannaCasta/the-divine-table) — the books, their covers and the companion app; Books I and V complete, the Prompts Vault book in process
+
+Everything in one place: https://linktr.ee/christiannacasta
 
 ## Contact
 
