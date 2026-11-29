@@ -1,5 +1,7 @@
 # Christianna Casta
 
+**I think in systems, and I build worlds.**
+
 **AI Systems Builder · Client Experience Executive · Founder, Christianna Casta, Inc.**
 
 I design and direct AI systems that run real business operations, and I lead the client experience for a luxury real estate developer. My work gives owners back their time, their control, and their freedom while their business expands.
@@ -52,6 +54,14 @@ I am proficient across the major AI platforms and I use them daily to build work
 - [The Divine Table](https://github.com/ChristiannaCasta/the-divine-table) — the books, their covers and the companion app; Books I and V complete, the Prompts Vault book in process
 
 Everything in one place: https://linktr.ee/christiannacasta
+
+## Links
+
+- Prompts Vault: https://promptsvault.co
+- Linktree: https://linktr.ee/christiannacasta
+- YouTube: https://www.youtube.com/@PromptsVaultTM
+- Instagram: https://www.instagram.com/christiannacasta
+- https://christiannacasta.com
 
 ## Contact
 
