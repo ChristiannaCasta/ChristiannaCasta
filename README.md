@@ -39,15 +39,15 @@ I am proficient across the major AI platforms and I use them daily to build work
 
 **Prompts Vault · The Casta Method** — my AI systems product, live at https://promptsvault.co
 
-- [Prompts Vault Funnel](https://github.com/ChristiannaCasta/prompts-vault-funnel) — the main sales funnel, live, update in progress
-- [Prompts Vault Split One Funnel](https://github.com/ChristiannaCasta/prompts-vault-split-one-funnel) — companion funnel, under design review
-- [Prompts Vault Split Two Funnel](https://github.com/ChristiannaCasta/prompts-vault-split-two-funnel) — companion funnel, under design review
-- [Prompts Vault Members Area](https://github.com/ChristiannaCasta/prompts-vault-members-area) — the members home: public showcase with the prompt libraries locked, and a code protected sample peek inside
+- [Prompts Vault Funnel](https://github.com/ChristiannaCasta/prompts-vault/tree/main/funnel) — the main sales funnel, live, update in progress
+- [Prompts Vault Split One Funnel](https://github.com/ChristiannaCasta/prompts-vault/tree/main/split-one-funnel) — companion funnel, under design review
+- [Prompts Vault Split Two Funnel](https://github.com/ChristiannaCasta/prompts-vault/tree/main/split-two-funnel) — companion funnel, under design review
+- [Prompts Vault Members Area](https://github.com/ChristiannaCasta/prompts-vault/tree/main/members-area) — the members home: public showcase with the prompt libraries locked, and a code protected sample peek inside
 
 **Timeless · The Casta Effect** — the wellness line
 
-- [Timeless Funnels](https://github.com/ChristiannaCasta/timeless-funnels) — the Timeless funnel set, under design review
-- [Timeless App](https://github.com/ChristiannaCasta/timeless-app) — the Timeless members app, in process; its product areas are members only
+- [Timeless Funnels](https://github.com/ChristiannaCasta/timeless/tree/main/funnels) — the Timeless funnel set, under design review
+- [Timeless App](https://github.com/ChristiannaCasta/timeless/tree/main/app) — the Timeless members app, in process; its product areas are members only
 
 **The Divine Table** — my cookbook series, published on Amazon KDP
 
