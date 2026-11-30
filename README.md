@@ -61,6 +61,7 @@ Everything in one place: https://linktr.ee/christiannacasta
 - Linktree: https://linktr.ee/christiannacasta
 - YouTube: https://www.youtube.com/@PromptsVaultTM
 - Instagram: https://www.instagram.com/christiannacasta
+-  LinkedIn: https://www.linkedin.com/in/christiannacasta
 - https://christiannacasta.com
 
 ## Contact
